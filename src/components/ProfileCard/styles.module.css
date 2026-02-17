@@ -1,0 +1,58 @@
+.bannerImage{
+  height:100%;
+  width:100%;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.bannerContainer{
+  height:50%;
+  border-radius: 20px;
+}
+
+.profileImage{
+  height:115px;
+  width:115px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  top:38%;
+  right:35%;
+}
+
+.profileContainer{
+  width:356px;
+  height:461px;
+  display:flex;
+  flex-direction: column;
+  position: relative;
+  margin-left:20px;
+  margin-top:20px;
+}
+
+.info{
+  height:50%;
+  width:100%;
+  background-color: #0E0E1B;
+  color:white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap:10px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.name{
+  font-weight: 400;
+  font-family: 'inter';
+  font-size: 2rem;
+}
+.role{
+  font-weight: 400;
+  font-family: 'inter';
+  font-size: 1.2rem;
+  color:#999999;
+}
