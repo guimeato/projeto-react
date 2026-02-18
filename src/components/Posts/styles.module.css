@@ -1,0 +1,84 @@
+.postContainer{
+  display: flex;
+  flex-direction: column;
+  padding: 20px 8px;
+  background-color: #0E0E1B;
+  min-height: 500px;
+  width:800px;
+  margin-top:20px;
+  position: relative;
+  border-radius: 20px;
+  gap:70px;
+}
+
+.profile{
+  display:flex;
+  color:white;
+  align-items: center;
+  padding-left: 40px;
+}
+
+.profileInfo{
+  display: flex;
+  flex-direction: column;
+  padding-left:10px;
+  gap:4px;
+}
+
+.profileName{
+  font-size:1.5rem;
+  font-weight:400;
+}
+
+.profileRole{
+  color: #999999;
+  font-size:1rem;
+  font-weight:400;
+}
+
+.time{
+  position: absolute;
+  top:40px;
+  right:50px;
+}
+
+.containerMessage{
+  display:flex;
+  justify-content: center;
+  width:100%;
+  font-size: 1rem;
+  color:white;
+  font-weight: normal;
+}
+
+.message{
+  width:85%;
+}
+
+.containerFeedback{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width:100%;
+  color:white;
+  gap:20px;
+}
+
+.containerFeedback button{
+  align-self:flex-start;
+  margin-left: 3.6rem;
+  
+}
+
+.feedback{
+  width:85%;
+  
+}
+
+.profilePicture{
+  height: 73px;
+  width: 73px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
