@@ -1,0 +1,14 @@
+.inputContainer {
+  width: 85%;
+  background: white;
+  border: 0;
+  resize: none;
+  height: 6rem;
+  padding: 1rem;
+  border-radius: 8px;
+  line-height: 1.4;
+}
+
+.inputContainer:focus {
+  outline: 1px solid #00b37e;
+}
