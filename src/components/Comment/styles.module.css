@@ -1,0 +1,99 @@
+
+.commentBox {
+  display: flex;
+  gap: 1rem;
+  width: 85%; 
+  margin: 1.5rem auto 0; 
+}
+
+
+.commentBox img {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 1.5rem;
+  object-fit: cover;
+}
+
+
+.commentArea {
+  flex: 1; 
+}
+
+
+.commentContent {
+  background: #1C1C2F; 
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+
+.commentContent header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between; 
+}
+
+.authorAndTime strong {
+  display: block;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #e1e1e6;
+}
+
+.authorAndTime time {
+  display: block;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: #8d8d99;
+}
+
+
+.commentContent button {
+  background: transparent;
+  border: 0;
+  color: #8d8d99;
+  cursor: pointer;
+  line-height: 0;
+  border-radius: 2px;
+  transition: color 0.1s;
+}
+
+.commentContent button:hover {
+  color: #f75a68; 
+}
+
+
+.commentContent p {
+  margin-top: 1rem;
+  color: #e1e1e6;
+}
+
+
+.commentArea footer {
+  margin-top: 1rem;
+}
+
+.commentArea footer button {
+  background: transparent;
+  border: 0;
+  color: #8d8d99;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  border-radius: 2px;
+}
+
+.commentArea footer button:hover {
+  color: #00b37e; 
+}
+
+.commentArea footer button svg {
+  margin-right: 0.5rem; 
+}
+
+
+.commentArea footer button span::before {
+  content: "\2022"; 
+  padding: 0 0.5rem;
+}
